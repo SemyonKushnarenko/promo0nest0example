@@ -1,7 +1,11 @@
 .agents
 skills-lock.json
-.env
 /generated/prisma
 node_modules
 dist
 speech.txt
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+branch_structure.json
+config.bat
